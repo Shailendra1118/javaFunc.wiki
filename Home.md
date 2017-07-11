@@ -20,12 +20,19 @@ Along with Git commands to make your life easy.
 >git push --set-upstream origin new-branch
 
 
+
 ******For deploying in tomcat -******
 
--Dcatalina.base="XXProjectRepo\.metadata\.plugins\org.eclipse.wst.server.core\tmp0" 
--Dcatalina.home="XXProjectRepo\apache-tomcat-6.0.24" 
--Dwtp.deploy="XXProjectRepo\.metadata\.plugins\org.eclipse.wst.server.core\tmp0\wtpwebapps" 
--Djava.endorsed.dirs="XXProjectRepo\apache-tomcat-6.0.24\endorsed" 
--Dnias.config.file="properties/xxx.properties" 
--Dlog.dir="X" 
--Duser.timezeone=UTC
+>-Dcatalina.base="XXProjectRepo\.metadata\.plugins\org.eclipse.wst.server.core\tmp0" 
+
+>-Dcatalina.home="XXProjectRepo\apache-tomcat-6.0.24" 
+
+>-Dwtp.deploy="XXProjectRepo\.metadata\.plugins\org.eclipse.wst.server.core\tmp0\wtpwebapps" 
+
+>-Djava.endorsed.dirs="XXProjectRepo\apache-tomcat-6.0.24\endorsed" 
+
+>-Dnias.config.file="properties/xxx.properties" 
+
+>-Dlog.dir="X" 
+
+>-Duser.timezeone=UTC
