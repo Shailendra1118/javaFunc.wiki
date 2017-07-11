@@ -12,6 +12,13 @@ Along with Git commands to make your life easy.
 ******Want to completely throw away all your uncommitted changes -******
 >git reset --hard HEAD.	
 
+**Create new branch from remote -**
+>git clone xxx.git
+
+>git checkout -b new-branch existing-branch
+
+>git push --set-upstream origin new-branch
+
 
 ******For deploying in tomcat -******
 
