@@ -1,7 +1,20 @@
 Welcome to the javaFunc wiki!
 Along with Git commands to make your life easy.
 
-For deploying in tomcat -
+******Rename branch******
+
+>git branch -m \<branch-name\>
+
+>git push origin :\<old-branch\> \<new-branch-mentioned-above\>
+
+>git push origin -u \<branch-name\>
+
+******Want to completely throw away all your uncommitted changes -******
+>git reset --hard HEAD.	
+
+
+******For deploying in tomcat -******
+
 -Dcatalina.base="XXProjectRepo\.metadata\.plugins\org.eclipse.wst.server.core\tmp0" 
 -Dcatalina.home="XXProjectRepo\apache-tomcat-6.0.24" 
 -Dwtp.deploy="XXProjectRepo\.metadata\.plugins\org.eclipse.wst.server.core\tmp0\wtpwebapps" 
