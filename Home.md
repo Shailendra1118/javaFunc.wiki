@@ -39,3 +39,5 @@ Along with Git commands to make your life easy.
 
 ## # System design links -
 https://github.com/shashank88/system_design
+
+http://perspectives.mvdirona.com/2008/06/facebook-needle-in-a-haystack-efficient-storage-of-billions-of-photos/
