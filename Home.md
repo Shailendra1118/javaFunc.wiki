@@ -19,7 +19,8 @@ Along with Git commands to make your life easy.
 
 >git push --set-upstream origin new-branch
 
-
+## Check commit history
+>git log --stat -2 (2 here limit the result up to last two commits only
 
 ******For deploying in tomcat -******
 
