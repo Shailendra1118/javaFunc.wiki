@@ -24,7 +24,7 @@ Along with Git commands to make your life easy.
 
 
 ****Tagging your branch before merging into master branch****
->git tag -a <current branch name>-M-V1 -m 'comments for your reference' 
+>git tag -a \<current branch name\> -m 'comments for your reference' 
 
 
 
