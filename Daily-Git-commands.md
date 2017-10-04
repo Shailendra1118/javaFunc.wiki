@@ -19,8 +19,14 @@ Along with Git commands to make your life easy.
 
 >git push --set-upstream origin new-branch
 
-## Check commit history
+****Check commit history****
 >git log --stat -2 (2 here limit the result up to last two commits only
+
+
+****Tagging your branch before merging into master branch****
+>git tag -a <current branch name>-M-V1 -m 'comments for your reference' 
+
+
 
 ******For deploying in tomcat -******
 
