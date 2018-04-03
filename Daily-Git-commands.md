@@ -1,6 +1,9 @@
 Welcome to the javaFunc wiki!
 Along with Git commands to make your life easy.
 
+Good read -
+https://sethrobertson.github.io/GitFixUm/fixup.html
+
 ******Rename branch******
 
 >git branch -m \<branch-name\>
