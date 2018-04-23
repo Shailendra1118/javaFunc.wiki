@@ -12,7 +12,7 @@ https://sethrobertson.github.io/GitFixUm/fixup.html
 
 >git push origin -u \<branch-name\>
 
-******Want to completely throw away all your uncommitted changes -******
+******Want to completely throw away all your un-pushed changes -******
 >git reset --hard HEAD.	
 
 **Create new branch from remote -**
