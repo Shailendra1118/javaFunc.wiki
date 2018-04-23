@@ -26,6 +26,9 @@ https://sethrobertson.github.io/GitFixUm/fixup.html
 >git log --stat -2 (2 here limit the result up to last two commits only
 
 
+****Undo committed or staged changes****
+>git reset HEAD~ (last commit)
+
 ****Tagging your branch before merging into master branch****
 >git tag -a \<current branch name\> -m 'comments for your reference' 
 
