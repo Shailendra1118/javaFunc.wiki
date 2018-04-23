@@ -29,6 +29,9 @@ https://sethrobertson.github.io/GitFixUm/fixup.html
 ****Undo committed or staged changes****
 >git reset HEAD~ (last commit)
 
+****Undo pushed changes****
+>git revert HEAD (because someone has already your pushed changes, this will create new commit)
+
 ****Tagging your branch before merging into master branch****
 >git tag -a \<current branch name\> -m 'comments for your reference' 
 
